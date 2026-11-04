@@ -1,0 +1,55 @@
+/* Bit Kingdoms site: dark like the game's menus, gold headings. */
+:root {
+  --bg: #12161c;
+  --card: #1a2029;
+  --line: #2a313c;
+  --text: #dfe3e8;
+  --muted: #8b949e;
+  --gold: #e8c26e;
+  --link: #9cc3ff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--link); }
+h1 { color: var(--gold); font-size: 2.2rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: 0.01em; }
+h2 { color: var(--gold); font-size: 1.1rem; margin: 32px 0 6px; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+.muted { color: var(--muted); }
+
+/* Home: everything centred in the middle of the screen. */
+.home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 48px 16px;
+}
+.home .icon { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45); margin-bottom: 22px; }
+.home .lead { font-size: 1.15rem; max-width: 520px; margin: 4px 0 6px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 28px; }
+.buttons a {
+  display: inline-block;
+  padding: 9px 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.buttons a:hover { border-color: var(--gold); color: var(--gold); }
+
+/* Privacy: a centred header over a readable column of text. */
+.page { max-width: 700px; margin: 0 auto; padding: 32px 16px 64px; }
+.page header { text-align: center; padding-bottom: 20px; margin-bottom: 8px; border-bottom: 1px solid var(--line); }
+.page header .icon { width: 64px; height: 64px; border-radius: 14px; display: block; margin: 0 auto 14px; }
+.back { margin: 0 0 20px; font-size: 0.95rem; }
+footer { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); }
