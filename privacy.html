@@ -13,12 +13,12 @@
 <header>
 <img class="icon" src="icon.png" alt="">
 <h1>Privacy Policy</h1>
-<p class="muted">Effective November 5, 2026</p>
+<p class="muted">Effective November 13, 2026</p>
 </header>
 
 <p>Bit Kingdoms is a small game made by one independent developer. This page explains, in plain words,
 what the game stores about you, why, and how to have it deleted. The short version: we keep only what
-online play needs. There are no ads, no analytics, no tracking and no selling of data.</p>
+online play needs. There are no ads, no analytics services, no tracking and no selling of data.</p>
 
 <h2>What stays on your phone</h2>
 <p>Your settings, your colour and look choices, your stats against the bots, and a secret key the app
@@ -34,7 +34,16 @@ choose to send as feedback.</p>
   <li><strong>Your rating</strong> and how many rated games you've played.</li>
   <li><strong>If you link Sign in with Apple or Sign in with Google:</strong> the ID number Apple or Google gives our app for you,
     so you can get your account back on a new phone. We don't ask for or keep your name, email address or contacts.</li>
+  <li><strong>If you turn on notifications:</strong> your phone's notification address (below).</li>
 </ul>
+
+<h2>Notifications</h2>
+<p>Notifications are off until you turn them on and allow them on your phone. They tell you when a friend asks you for a
+game, when someone is looking for an online game, and shortly before an event such as a play hour; you choose which in
+Settings. To send them, your phone gets a notification address from Google's Firebase Cloud Messaging (on iPhone, through
+Apple's push notification service), and our server keeps that address with your account. A notification carries only the
+game's message, for example a friend's username. The address is removed when you turn notifications off, when you delete
+your account, or when it stops working.</p>
 
 <h2>Online matches</h2>
 <p>When you play online, the server passes each player's moves to the other. After a match it saves a record of the
@@ -45,8 +54,9 @@ server. Your opponent sees your username, rating and unique-unit pick during the
 <h2>Feedback you send</h2>
 <p>If you use <em>Send feedback</em> or <em>Report a problem</em> in the game, the server keeps your message with your
 username (if you have one), the app version and your phone's system version (for example "iOS 27.0"). If you leave
-"Include my last 3 games" ticked, it also keeps a short summary of those games: online or against a bot, the opponent's
-name, the result, how long it lasted and, for online games, the match's ID code so we can replay it. We use this only to
+"Include my last 3 bot games and last 3 online games" ticked, it also keeps a short summary of those games: online or against a bot, the opponent's
+name, the result, how long it lasted and, for online games, the match's ID code so we can replay it. For games against a bot
+it also keeps a recording of the game's moves (a few kilobytes), so we can watch what happened. We use this only to
 fix problems and improve the game, and delete messages once they've been dealt with or when you ask.</p>
 
 <h2>Server logs</h2>
@@ -55,9 +65,10 @@ find problems. Our hosting provider, Fly.io, runs the server in the United State
 connections, including IP addresses, as part of running its network.</p>
 
 <h2>Who we share it with</h2>
-<p>Nobody, except the services that make the game work: Fly.io (hosting), and Apple or Google when you choose to sign in
-with them (their own privacy policies cover what they do during sign-in). We don't sell or rent your information, and we
-don't use it for advertising.</p>
+<p>Nobody, except the services that make the game work: Fly.io (hosting), Apple or Google when you choose to sign in
+with them, and Google's Firebase Cloud Messaging and Apple's push notification service when you turn on notifications
+(their own privacy policies cover what they do). We don't sell or rent your information, and we don't use it for
+advertising.</p>
 
 <h2>How long we keep it</h2>
 <p>Your account stays until you ask us to delete it. Match records are kept for game balance, with players shown only as
