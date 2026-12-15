@@ -88,6 +88,8 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
 }
 .feature h2 { margin: 0 0 6px; }
 .feature p { margin: 0; color: #c9ced5; }
+/* The last card (Fair) runs the full width: seven cards don't fill rows of 2 or 3. */
+.feature:last-child { grid-column: 1 / -1; }
 
 .gallery {
   display: flex;
