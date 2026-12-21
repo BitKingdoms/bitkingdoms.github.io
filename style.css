@@ -71,7 +71,7 @@ a.store:hover { border-color: var(--gold); }
 
 main { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
 
-.trailer video { display: block; width: 100%; max-width: 420px; margin: 0 auto 40px; border-radius: 20px; background: #000; }
+.trailer video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; max-width: 360px; margin: 0 auto 40px; border-radius: 20px; border: 1px solid var(--line); background: #000; }
 
 .features {
   display: grid;
@@ -118,6 +118,10 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
   font-weight: 600;
   text-decoration: none;
 }
+
+.follow { margin: 28px 0 6px; color: var(--muted); font-size: 0.95rem; }
+.community .links a { color: var(--link); padding: 4px 2px; }
+.community .links a:hover { color: var(--gold); }
 
 footer { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 48px; padding: 20px 16px 32px; border-top: 1px solid var(--line); }
 footer p { margin: 10px 0 0; }
