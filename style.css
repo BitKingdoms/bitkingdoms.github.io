@@ -120,8 +120,10 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
 }
 
 .follow { margin: 28px 0 6px; color: var(--muted); font-size: 0.95rem; }
-.community .links a { color: var(--link); padding: 4px 2px; }
-.community .links a:hover { color: var(--gold); }
+.social { display: flex; justify-content: center; gap: 12px; }
+.social a { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--card); border: 1px solid var(--line); color: var(--text); }
+.social a:hover, .social a:focus-visible { color: var(--gold); border-color: var(--gold); }
+.social svg { width: 21px; height: 21px; fill: currentColor; }
 
 footer { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 48px; padding: 20px 16px 32px; border-top: 1px solid var(--line); }
 footer p { margin: 10px 0 0; }
