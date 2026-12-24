@@ -108,7 +108,7 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
   scroll-snap-align: start;
 }
 
-.community, .maker { text-align: center; margin: 0 auto 40px; max-width: 620px; }
+.about, .community, .maker { text-align: center; margin: 0 auto 40px; max-width: 620px; }
 .button {
   display: inline-block;
   padding: 10px 22px;
